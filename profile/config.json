@@ -1,0 +1,61 @@
+{
+  "username": "Darshanit",
+  "name": "DARSHAN",
+  "role": "Software engineer building web, blockchain and cloud projects",
+  "location": "India",
+  "photo": "profile/photo.jpg",
+  "photoZoom": 1.0,
+
+  "about": [
+    { "message": "feat: building web, blockchain & cloud projects", "date": "today" },
+    { "message": "learn: Web3, smart contracts and AWS", "date": "this week" },
+    { "message": "ship: rebuilt my profile as animated square cards", "date": "this month" },
+    { "message": "chore: believe clean code is an art form", "date": "always" }
+  ],
+
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Angular", "icon": "angular" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Solidity", "icon": "solidity" },
+    { "name": "AWS", "icon": "cloud" },
+    { "name": "Git", "icon": "git" },
+    { "name": "VS Code", "icon": "code" },
+    { "name": "Postman", "icon": "postman" }
+  ],
+
+  "projects": [],
+
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/Darshanit", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/darshan-s02/", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:sdarshanit@gmail.com", "icon": "mail" },
+    { "label": "Instagram", "url": "", "icon": "instagram" }
+  ],
+
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  },
+
+  "_notes": {
+    "photo": "Put a photo at profile/photo.jpg. Without one, the header uses your GitHub avatar after the first fetch, or a sample face. photoZoom above 1 crops tighter on the face.",
+    "projects": "Leave empty to use your pinned repos automatically. Or list 4 like: { \"name\": \"repo\", \"url\": \"https://github.com/Darshanit/repo\", \"description\": \"One sentence.\", \"language\": \"JavaScript\", \"tags\": [\"web3\", \"node\"] }",
+    "links": "A link with an empty url is skipped.",
+    "icons": "Icon names are simple-icons slugs (simpleicons.org). If a slug is missing, a line icon is drawn: cloud, code, linkedin, mail, link."
+  }
+}
