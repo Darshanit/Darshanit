@@ -32,7 +32,7 @@
 <rect x="230" y="219" width="12" height="12" rx="2.4" fill="#9A0B10" stroke="#1E0B0C" stroke-width="1.5"/>
 <text x="250" y="229" font-size="11" fill="#7A5E5A">longest streak</text>
 <rect x="856" y="84" width="1" height="113" fill="#EAD3CC"/>
-<g class="a ki"><text x="880" y="120" font-size="30" font-weight="700" fill="#1E0B0C">228</text><text x="992" y="110" font-size="15" fill="#1E0B0C">contributions</text><text x="992" y="129" font-size="12" fill="#7A5E5A">Dec 21, 2025 – Dec 21, 2026</text></g>
+<g class="a ki"><text x="880" y="120" font-size="30" font-weight="700" fill="#1E0B0C">228</text><text x="992" y="110" font-size="15" fill="#1E0B0C">contributions</text><text x="992" y="129" font-size="12" fill="#7A5E5A">Dec 21, 2025 – Dec 22, 2026</text></g>
 <g class="a kj"><text x="880" y="172" font-size="30" font-weight="700" fill="#1E0B0C">0</text><text x="992" y="162" font-size="15" fill="#1E0B0C">days current streak</text><text x="992" y="181" font-size="12" fill="#7A5E5A">start one today</text></g>
 <g class="a kk"><text x="880" y="224" font-size="30" font-weight="700" fill="#9A0B10">5</text><text x="992" y="214" font-size="15" fill="#1E0B0C">days longest streak</text><text x="992" y="233" font-size="12" fill="#7A5E5A">Jun 23 – Jun 27</text></g>
 </svg>
